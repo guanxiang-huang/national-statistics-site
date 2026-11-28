@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Japan in Numbers — National Statistics Atlas</title>
+<meta name="description" content="An independent atlas of Japan's official statistics: population, economy, trade, health, education, energy and environment, with every figure sourced.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site">
+  <div class="topbar">
+    <h1>Japan in Numbers <span class="jp">日本統計アトラス</span></h1>
+    <p class="tag">An independent atlas of Japan&rsquo;s official statistics &middot; 2014&ndash;2024</p>
+  </div>
+  <nav class="main" aria-label="Sections">
+    <div class="wrap" id="nav">
+      <a href="#/" data-route="">Overview</a>
+      <a href="#/population" data-route="population">Population</a>
+      <a href="#/economy" data-route="economy">Economy</a>
+      <a href="#/trade" data-route="trade">Trade</a>
+      <a href="#/health" data-route="health">Health</a>
+      <a href="#/education" data-route="education">Education</a>
+      <a href="#/energy" data-route="energy">Energy &amp; Environment</a>
+      <a href="#/sources" data-route="sources">Sources</a>
+    </div>
+  </nav>
+</header>
+<main id="app" aria-live="polite"></main>
+<footer class="site">
+  <p>Figures: World Bank, World Development Indicators (API vintage last updated 11 Nov 2026; accessed 28 Nov 2026), unless a figure is marked otherwise. CO&#8322; figures: Global Carbon Budget 2025 via Our World in Data. This is an independent atlas, not affiliated with the Statistics Bureau of Japan or the World Bank. Every value on this site is listed with its source on the <a href="#/sources">Sources</a> page.</p>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
